@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it in your research."
+title: eventkit-ml
+type: software
+authors:
+  - family-names: Yavuz
+    given-names: Hasan Mert
+version: 0.1.0
+license: MIT
+keywords:
+  - event cameras
+  - electromyography
+  - spike encoding
+  - neuromorphic computing
