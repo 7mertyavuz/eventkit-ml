@@ -16,3 +16,6 @@ test = ["pytest>=7"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[project.scripts]
+eventkit = "eventkit_ml.cli:main"
